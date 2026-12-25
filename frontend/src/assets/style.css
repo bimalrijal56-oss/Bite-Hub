@@ -1,0 +1,369 @@
+
+:root {
+  /* Primary Brand Colors */
+  --primary: #F4511E;
+  --primary-hover: #DB390F;
+  --primary-light: #FF7043;
+
+  /* Red Colors */
+  --red: #D9230F;
+  --red-dark: #B71908;
+
+  /* Background Colors */
+  --background: #FFF2E8;
+  --background-light: #FFF8F3;
+  --background-peach: #FDE8D8;
+  --surface: #FFFFFF;
+  --surface-hover: #FFF0E5;
+
+  /* Text Colors */
+  --text-primary: #171717;
+  --text-secondary: #45403C;
+  --text-muted: #817873;
+  --heading: #512A13;
+
+  /* Borders */
+  --border: #F3DFD1;
+
+  /* Status Colors */
+  --success: #159447;
+  --warning: #FFB52E;
+  --error: #D9230F;
+
+  /* Gradients */
+  --hero-gradient: linear-gradient(
+    115deg,
+    #F4511E,
+    #E82E0D,
+    #B71908
+  );
+
+  --button-gradient: linear-gradient(
+    100deg,
+    #FF5A25,
+    #E9380D
+  );
+
+  /* Shadows */
+  --shadow-card: 0 5px 20px rgba(81, 42, 19, 0.08);
+  --shadow-hover: 0 8px 25px rgba(81, 42, 19, 0.14);
+
+  --footer-bg:#3a3a3a;
+}
+
+.logo-head {
+    height: 100px;
+    width: 120px;
+    min-width: 120px;
+    flex: 0 0 120px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-head img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.main-header a,
+.main-header .navbar-nav .nav-link {
+  color: var(--text-primary);
+}
+
+.main-header .navbar-nav .nav-item.active {
+  padding: 0.1rem 0.6rem;
+  border-radius: 50rem;
+  background: var(--primary);
+}
+
+.main-header .navbar-nav .nav-item.active > a,
+.main-header .navbar-nav .nav-item.active > i {
+  color: #fff;
+}
+
+.form-control{
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(244, 81, 30, 0.15);
+}
+
+.form-control:focus{
+    outline:none;
+     border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(244, 81, 30, 0.15);
+}
+
+.account-info{
+  height: 35px;
+  width: 35px;
+  border-radius:50%;
+  background:var(--primary-light);
+}
+
+@media (min-width: 768px) {
+  .main-header .navbar > .container-fluid {
+    flex-wrap: nowrap;
+  }
+
+  .main-header .navbar-collapse {
+    min-width: 0;
+  }
+
+  .main-header .navbar-nav {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+
+  .main-header .navbar-nav .nav-item {
+    flex: 0 0 auto;
+    gap: 0.35rem;
+    margin: 0 0.55rem;
+  }
+
+  .main-header .navbar-nav .nav-link {
+    padding: 0.35rem 0.15rem;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .main-header .navbar-nav i,
+  .main-header .header-actions i {
+    font-size: 1.2rem;
+  }
+
+  .main-header form[role="search"] {
+    flex: 0 0 auto;
+  }
+
+  .main-header .search-box {
+    width: 170px;
+  }
+}
+
+.food{
+  height: 70px;
+  width: 70px;
+  display:flex;
+  justify-content:center;
+}
+
+.more-icon{
+  color:var(--primary-hover);
+}
+
+.food-text{
+  font-size:0.8rem;
+  font-weight:bold;
+}
+
+.restaurant-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 320px));
+  justify-content: center;
+  gap: 20px;
+  width: calc(100% - 32px);
+  max-width: 1080px;
+  margin: 24px auto;
+}
+
+.restaurant-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  text-align: left;
+}
+
+.restaurant-banner {
+  position: relative;
+  height: 200px;
+}
+
+.restaurant-banner > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.restaurant-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #159447;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.restaurant-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px 12px;
+}
+
+.restaurant-logo {
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+.restaurant-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.restaurant-info {
+  min-width: 0;
+}
+
+.restaurant-name {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.restaurant-description {
+  margin: 2px 0 7px;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.restaurant-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.delivery-time,
+.delivery-fee {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.delivery-time {
+  color: var(--text-muted);
+}
+
+.delivery-fee {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.footer-card {
+  width: 100%;
+  min-height: 180px;
+  box-sizing: border-box;
+  flex-direction: row;
+  align-items: stretch;
+  color:  #FFFFFF;
+}
+
+.footer-card .text-dark,
+.footer-card a {
+  color: var(--background-light) !important;
+}
+
+.footer-card > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.footer-logo {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  margin: 0;
+  padding: 1rem 1rem 0;
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Offset the transparent padding above the logo artwork. */
+  margin-top: -16.67%;
+  object-fit: contain;
+}
+
+.footer-logo-text {
+  margin: -12% 0 0;
+  text-align: center;
+}
+
+.logo-box hr {
+  margin: 0.5rem 0;
+}
+
+.quick-links-icon,.nepal,.geo-icon{
+  color:var(--primary);
+}
+
+.card{
+  background-color: var(--footer-bg);
+}
+
+.facebook,.instagram,.twitter,.linkedin{
+  height: 35px;
+  width: 35px;
+  background-color: var(--text-primary);
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+}
+
+.link:hover,
+.facebook:hover,
+.instagram:hover,
+.twitter:hover,
+.linkedin:hover{
+  transform:scale(1.05);
+  transition: all 0.3s ease-in-out;
+  color:var(--primary-hover);
+  
+  
+}
+.facebook:hover,
+.instagram:hover,
+.twitter:hover,
+.linkedin:hover{
+background-color:var(--primary-hover);
+}
+
+.link a:hover{
+  color:var(--primary-hover)!important;
+}
